@@ -1,0 +1,286 @@
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.csproj.AssemblyReference.cache
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/rpswa.dswa.cache.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.GeneratedMSBuildEditorConfig.editorconfig
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.AssemblyInfoInputs.cache
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.AssemblyInfo.cs
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.csproj.CoreCompileInputs.cache
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.MvcApplicationPartsAssemblyInfo.cache
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/appsettings.Development.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/appsettings.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.staticwebassets.endpoints.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.exe
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.deps.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.runtimeconfig.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.pdb
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/BCrypt-Net-Next.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/BouncyCastle.Cryptography.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Dapper.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Dapper.AOT.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/FluentValidation.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/FluentValidation.DependencyInjectionExtensions.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Hangfire.Core.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Hangfire.PostgreSql.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/HtmlAgilityPack.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/MailKit.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Mapster.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Mapster.Core.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/MediatR.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/MediatR.Contracts.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Configuration.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Binder.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Hosting.Abstractions.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/MimeKit.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Newtonsoft.Json.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Npgsql.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.AspNetCore.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Extensions.Hosting.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Extensions.Logging.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Formatting.Compact.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Settings.Configuration.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Sinks.Console.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Sinks.Debug.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Sinks.File.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Collections.Immutable.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.IO.Pipelines.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Security.Cryptography.Pkcs.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Text.Json.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ca/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/de/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/es/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/fa/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/fr/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/nb/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/nl/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pt-BR/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pt-PT/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pt/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/sv/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/tr-TR/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh-TW/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh/Hangfire.Core.resources.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Application.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Domain.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Infrastructure.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Infrastructure.pdb
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Application.pdb
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Domain.pdb
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/rjimswa.dswa.cache.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/scopedcss/bundle/TopJobsAlert.API.styles.css
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/staticwebassets.build.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/staticwebassets.build.json.cache
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/staticwebassets.development.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/swae.build.ex.cache
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsA.0B417F6F.Up2Date
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/refint/TopJobsAlert.API.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.pdb
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.genruntimeconfig.cache
+C:/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/ref/TopJobsAlert.API.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/appsettings.Development.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/appsettings.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.staticwebassets.endpoints.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.deps.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.runtimeconfig.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.API.pdb
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/BCrypt-Net-Next.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/BouncyCastle.Cryptography.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Dapper.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Dapper.AOT.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/FluentValidation.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/FluentValidation.DependencyInjectionExtensions.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Hangfire.Core.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Hangfire.PostgreSql.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/HtmlAgilityPack.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/MailKit.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Mapster.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Mapster.Core.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/MediatR.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/MediatR.Contracts.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Configuration.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Binder.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Diagnostics.Abstractions.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Hosting.Abstractions.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/MimeKit.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Newtonsoft.Json.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Npgsql.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.AspNetCore.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Extensions.Hosting.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Extensions.Logging.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Formatting.Compact.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Settings.Configuration.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Sinks.Console.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Sinks.Debug.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Serilog.Sinks.File.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Collections.Immutable.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.IO.Pipelines.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Security.Cryptography.Pkcs.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Text.Json.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ca/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/de/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/es/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/fa/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/fr/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/nb/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/nl/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pt-BR/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pt-PT/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pt/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/sv/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/tr-TR/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh-TW/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh/Hangfire.Core.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Application.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Domain.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Infrastructure.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Infrastructure.pdb
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Application.pdb
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/TopJobsAlert.Domain.pdb
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.csproj.AssemblyReference.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/rpswa.dswa.cache.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.AssemblyInfoInputs.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.AssemblyInfo.cs
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.csproj.CoreCompileInputs.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/rjimswa.dswa.cache.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/scopedcss/bundle/TopJobsAlert.API.styles.css
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/staticwebassets.build.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/staticwebassets.build.json.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/staticwebassets.development.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/swae.build.ex.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsA.0B417F6F.Up2Date
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/refint/TopJobsAlert.API.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.pdb
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/TopJobsAlert.API.genruntimeconfig.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/obj/Debug/net8.0/ref/TopJobsAlert.API.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Humanizer.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/Mono.TextTemplating.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.CodeDom.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Composition.Convention.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Composition.Hosting.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Composition.Runtime.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll

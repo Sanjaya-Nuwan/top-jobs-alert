@@ -1,0 +1,88 @@
+<div class="trigger-form-page">
+  <div class="form-container">
+    <div class="form-header">
+      <a routerLink="/dashboard" class="back-link">← Back to Dashboard</a>
+      <h1>{{ isEditMode ? 'Edit Trigger' : 'Create New Trigger' }}</h1>
+      <p class="subtitle">
+        {{ isEditMode ? 'Update your job alert settings.' : 'Set up a new job alert to monitor listings.' }}
+      </p>
+    </div>
+
+    @if (loading) {
+      <div class="loading">Loading...</div>
+    } @else {
+      @if (error) {
+        <div class="alert alert-error">{{ error }}</div>
+      }
+
+      <form [formGroup]="form" (ngSubmit)="onSubmit()">
+        <div class="form-group">
+          <label for="name">Trigger Name</label>
+          <input
+            id="name"
+            type="text"
+            formControlName="name"
+            placeholder="e.g., Software Engineer Jobs"
+            [class.invalid]="form.get('name')?.invalid && form.get('name')?.touched"
+          />
+          @if (form.get('name')?.hasError('required') && form.get('name')?.touched) {
+            <span class="error-text">Name is required</span>
+          }
+          @if (form.get('name')?.hasError('minlength') && form.get('name')?.touched) {
+            <span class="error-text">Name must be at least 3 characters</span>
+          }
+        </div>
+
+        <div class="form-group">
+          <label for="frequency">Check Frequency</label>
+          <select id="frequency" formControlName="frequency">
+            @for (freq of frequencies; track freq.value) {
+              <option [value]="freq.value">{{ freq.label }}</option>
+            }
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Job Categories</label>
+          <p class="help-text">Select which job categories to monitor.</p>
+          <div class="chip-grid">
+            @for (category of categories; track category.id) {
+              <button
+                type="button"
+                class="chip"
+                [class.selected]="isCategorySelected(category.id)"
+                (click)="toggleCategory(category.id)"
+              >
+                {{ category.name }}
+              </button>
+            }
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Filters</label>
+          <p class="help-text">Optionally narrow down results with filters.</p>
+          <div class="chip-grid">
+            @for (filter of filters; track filter.id) {
+              <button
+                type="button"
+                class="chip filter-chip"
+                [class.selected]="isFilterSelected(filter.id)"
+                (click)="toggleFilter(filter.id)"
+              >
+                {{ filter.name }}
+              </button>
+            }
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <a routerLink="/dashboard" class="btn-cancel">Cancel</a>
+          <button type="submit" [disabled]="form.invalid || saving" class="btn-primary">
+            {{ saving ? 'Saving...' : (isEditMode ? 'Update Trigger' : 'Create Trigger') }}
+          </button>
+        </div>
+      </form>
+    }
+  </div>
+</div>

@@ -1,0 +1,22 @@
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/bin/Debug/net8.0/TopJobsAlert.Domain.deps.json
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/bin/Debug/net8.0/TopJobsAlert.Domain.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/bin/Debug/net8.0/TopJobsAlert.Domain.pdb
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.AssemblyInfoInputs.cache
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.AssemblyInfo.cs
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.csproj.CoreCompileInputs.cache
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/refint/TopJobsAlert.Domain.dll
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.pdb
+C:/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/ref/TopJobsAlert.Domain.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/bin/Debug/net8.0/TopJobsAlert.Domain.deps.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/bin/Debug/net8.0/TopJobsAlert.Domain.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/bin/Debug/net8.0/TopJobsAlert.Domain.pdb
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.AssemblyInfoInputs.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.AssemblyInfo.cs
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.csproj.CoreCompileInputs.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/refint/TopJobsAlert.Domain.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/TopJobsAlert.Domain.pdb
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net8.0/ref/TopJobsAlert.Domain.dll

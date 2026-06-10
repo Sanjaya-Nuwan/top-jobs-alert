@@ -1,0 +1,11 @@
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/bin/Debug/net10.0/TopJobsAlert.Domain.deps.json
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/bin/Debug/net10.0/TopJobsAlert.Domain.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/bin/Debug/net10.0/TopJobsAlert.Domain.pdb
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net10.0/TopJobsAlert.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net10.0/TopJobsAlert.Domain.AssemblyInfoInputs.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net10.0/TopJobsAlert.Domain.AssemblyInfo.cs
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net10.0/TopJobsAlert.Domain.csproj.CoreCompileInputs.cache
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net10.0/TopJobsAlert.Domain.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net10.0/refint/TopJobsAlert.Domain.dll
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net10.0/TopJobsAlert.Domain.pdb
+/Users/sanjayanuwan/My Learning/Projects/TopJobsAlert/src/TopJobsAlert.Domain/obj/Debug/net10.0/ref/TopJobsAlert.Domain.dll

@@ -1,0 +1,73 @@
+<div class="dashboard">
+  <div class="dashboard-header">
+    <h1>My Job Triggers</h1>
+    <a routerLink="/triggers/new" class="btn-create">
+      <span>+</span> New Trigger
+    </a>
+  </div>
+
+  @if (loading) {
+    <div class="loading">Loading your triggers...</div>
+  } @else if (triggers.length === 0) {
+    <div class="empty-state">
+      <div class="empty-icon">🔔</div>
+      <h2>No triggers yet</h2>
+      <p>Create your first job alert trigger to start monitoring new job listings.</p>
+      <a routerLink="/triggers/new" class="btn-create">Create Your First Trigger</a>
+    </div>
+  } @else {
+    <div class="triggers-grid">
+      @for (trigger of triggers; track trigger.id) {
+        <div class="trigger-card" [class.inactive]="!trigger.isActive">
+          <div class="trigger-header">
+            <h3>{{ trigger.name }}</h3>
+            <label class="toggle">
+              <input
+                type="checkbox"
+                [checked]="trigger.isActive"
+                (change)="toggleTrigger(trigger)"
+              />
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+
+          <div class="trigger-meta">
+            <span class="badge frequency">{{ getFrequencyLabel(trigger.cronExpression) }}</span>
+            <span class="badge" [class.active]="trigger.isActive" [class.paused]="!trigger.isActive">
+              {{ trigger.isActive ? 'Active' : 'Paused' }}
+            </span>
+          </div>
+
+          @if (trigger.categories.length > 0) {
+            <div class="trigger-tags">
+              <span class="tag-label">Categories:</span>
+              @for (cat of trigger.categories; track cat.id) {
+                <span class="tag">{{ cat.name }}</span>
+              }
+            </div>
+          }
+
+          @if (trigger.filters.length > 0) {
+            <div class="trigger-tags">
+              <span class="tag-label">Filters:</span>
+              @for (filter of trigger.filters; track filter.id) {
+                <span class="tag filter-tag">{{ filter.name }}</span>
+              }
+            </div>
+          }
+
+          @if (trigger.lastRunAt) {
+            <div class="trigger-info">
+              Last run: {{ trigger.lastRunAt | date:'medium' }}
+            </div>
+          }
+
+          <div class="trigger-actions">
+            <a [routerLink]="['/triggers', trigger.id, 'edit']" class="btn-edit">Edit</a>
+            <button (click)="deleteTrigger(trigger)" class="btn-delete">Delete</button>
+          </div>
+        </div>
+      }
+    </div>
+  }
+</div>

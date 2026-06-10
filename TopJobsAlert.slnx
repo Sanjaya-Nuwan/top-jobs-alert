@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TopJobsAlert.API/TopJobsAlert.API.csproj" />
+    <Project Path="src/TopJobsAlert.Application/TopJobsAlert.Application.csproj" />
+    <Project Path="src/TopJobsAlert.Domain/TopJobsAlert.Domain.csproj" />
+    <Project Path="src/TopJobsAlert.Infrastructure/TopJobsAlert.Infrastructure.csproj" />
+  </Folder>
+</Solution>
